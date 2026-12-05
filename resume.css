@@ -171,6 +171,18 @@ em {
     margin-bottom: 10px;
 }
 
+.resume-links {
+    margin-bottom: 6px;
+}
+
+.resume-links a {
+    opacity: 0.9;
+}
+
+.resume-links a:hover {
+    opacity: 1;
+}
+
 #left-block-pic {
     padding-top: 30px;
     padding-bottom: 30px;
@@ -247,6 +259,10 @@ em {
 @media print {
     @page {
         margin: 8mm 10mm;
+    }
+
+    .no-print {
+        display: none !important;
     }
 
     div {

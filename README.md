@@ -12,9 +12,9 @@ Run from the repository directory:
 docker compose up -d --build --wait
 ```
 
-Open http://127.0.0.1:18082/. The default page is `resume.html`; the Chinese version is available at `/resume_cn.html`, and the PDF at `/resume.pdf`.
+Open http://127.0.0.1:18082/. The default page is `resume.html`; the Chinese version is available at `/resume_cn.html`, and the PDFs at `/resume.pdf` and `/resume_cn.pdf`.
 
-The image contains only the two HTML files, `resume.css`, and `resume.pdf`. Rebuild with the same command after editing these files. Nginx uses the pinned base image in `Dockerfile`, and Compose limits container logs to 20 MB × 3.
+The image contains only the two HTML files, `resume.css`, `resume.pdf`, and `resume_cn.pdf`. Rebuild with the same command after editing these files. Nginx uses the pinned base image in `Dockerfile`, and Compose limits container logs to 20 MB × 3.
 
 The port binds to loopback for local testing or a host reverse proxy. Set `PORT` to override the default 18082, for example in PowerShell:
 

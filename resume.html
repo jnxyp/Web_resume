@@ -3,7 +3,7 @@
 
 <head>
     <!-- Theme design by jn_xyp, all rights reserved -->
-    <!-- Durian Resume Version 1.5.3 -->
+    <!-- Durian Resume Version 1.5.5 -->
     <meta charset="UTF-8">
     <title>Yipeng Xin's Resume</title>
     <meta name="copyright" content="jn_xyp">
@@ -25,7 +25,7 @@
                     <ul id="info-list">
                         <li class="icon-item">
                             <i class="fas fa-phone"></i>
-                            <span class="icon-text">+1 647 877 0677</span>
+                            <span class="icon-text">+1 217 305 0300</span>
                         </li>
                         <li class="icon-item">
                             <i class="far fa-envelope"></i>
@@ -55,15 +55,15 @@
                             <div>
                                 <b>Programming Languages</b>
                                 <div>Proficient: Python, TypeScript / JavaScript</div>
-                                <div>Intermediate: Java, Haskell, C#</div>
+                                <div>Intermediate: Java, Kotlin, Ruby, Haskell, C#</div>
                             </div>
                         </li>
                         <li>
                             <div>
                                 <b>Frameworks & Tools</b>
-                                <div>Django, Flask, NodeJS / ExpressJS, ReactJS</div>
+                                <div>Django, Flask, NodeJS / ExpressJS, ReactJS, gRPC</div>
                                 <div>NumPy, Pandas, Scrapy, Prefect</div>
-                                <div>PostgreSQL, MySQL, SQLite, Redis</div>
+                                <div>PostgreSQL, MySQL, SQLite, MongoDB, Elasticsearch, Redis</div>
                             </div>
                         </li>
                         <li>
@@ -119,15 +119,13 @@
                     </ul>
                 </div>
             </div>
-            <br>
             <div class="resume block" id="left-block-meta">
                 <div class="resume block-body">
+                    <small>Durian Resume Version <code>1.5.5</code></small>
                     <br>
-                    <small>Durian Resume Version <code>1.5.4</code></small>
+                    <small>Last modified: Dec 05, 2026</small>
                     <br>
-                    <small>Last modified: Sept 01, 2025</small>
-                    <br>
-                    <small>© 2017-2025 jn_xyp</small>
+                    <small>© 2017-2026 jn_xyp</small>
                 </div>
             </div>
         </div>
@@ -144,11 +142,11 @@
                             </div>
                             <div class="org-title">Champaign, IL</div>
                         </div>
-                        <div class="float-right">Aug. 2025 - Present</div>
+                        <div class="float-right">Aug. 2025 - Present<br><small>GPA: 3.9</small></div>
                     </div>
                     <ul>
                         <li><strong>Master in Computer Science (MCS)</strong></li>
-                        <li>Expected graduation: <strong>Dec. 2026</strong></li>
+                        <li>Expected graduation: <strong>May 2027</strong></li>
                     </ul>
                 </div>
                 <div class="resume block-body">
@@ -174,6 +172,69 @@
                 <div class="resume icon-item block-title">
                     <i class="fas fa-briefcase"></i>
                     <span class="icon-text">Work Experience</span>
+                </div>
+                <div class="resume block-body">
+                    <div class="resume secondary-title emphasize">
+                        <div>
+                            <div class="job-title dark-blue">Software Engineer Intern</div>
+                            <div class="org-title"><a href="https://about.google/" target="_blank">Google</a>, Mountain
+                                View, CA
+                            </div>
+                        </div>
+                        <div class="float-right">Aug. 2026 - Nov. 2026</div>
+                    </div>
+                    <ul>
+                        <li>
+                            Re-architected fragmented product-specific notification backends (including <strong>Google
+                                Home app</strong>, <strong>Nest Hub</strong>, and <strong>Fitbit</strong>) on the
+                            <strong>Platform &amp; Devices</strong> team into a unified infrastructure supporting
+                            message delivery, device adaptation, rule filtering, rate limiting, deduplication, and
+                            product-team customization.
+                        </li>
+                        <li>
+                            Built services primarily in <strong>Kotlin</strong> and <strong>Java</strong> (migrating
+                            legacy Java components to Kotlin) with <strong>gRPC</strong> across all APIs; leveraged
+                            internal tooling and <strong>LLM-based automated code review</strong> workflows to ship
+                            <strong>20k+ lines of code</strong> in 3 months while reducing reviewer load.
+                        </li>
+                        <li>
+                            Launched the new system to production to handle partial notification traffic (<strong>~500k
+                                daily notifications</strong>), reducing backend processing latency from generation to
+                            dispatch from <strong>500ms to &lt;200ms</strong>.
+                        </li>
+                    </ul>
+                </div>
+                <div class="resume block-body">
+                    <div class="resume secondary-title emphasize">
+                        <div>
+                            <div class="job-title dark-blue">Software Engineer Intern</div>
+                            <div class="org-title"><a href="https://stripe.com" target="_blank">Stripe</a>, South San
+                                Francisco, CA
+                            </div>
+                        </div>
+                        <div class="float-right">May 2026 - Aug. 2026</div>
+                    </div>
+                    <ul>
+                        <li>
+                            Developed full-stack features for the Merchant Dashboard on the <strong>Developer &amp;
+                                End-user Experience Platform</strong> team; built and adapted Stripe's internal
+                            component library table in <strong>TypeScript</strong> and <strong>React</strong> for the
+                            <strong>Shipping Rates</strong> page with filtering, sorting, and complex <strong>layout
+                                memorization</strong>.
+                        </li>
+                        <li>
+                            Re-architected the backend query pipeline in <strong>Ruby</strong> and <strong>Java</strong>
+                            by indexing <strong>MongoDB</strong> data into <strong>Elasticsearch</strong> to power
+                            filter options and fast field-level keyword search and matching, and overlaid recent writes
+                            onto query results prior to index synchronization to prevent stale reads after updates.
+                        </li>
+                        <li>
+                            Implemented <strong>end-to-end (E2E) tests</strong> across the frontend and backend and
+                            shipped all changes to production; post-launch metrics showed <strong>p95 query latency
+                                reduced from 2000ms to &lt;300ms</strong>, eliminating long-tail latency and offloading
+                            MongoDB.
+                        </li>
+                    </ul>
                 </div>
                 <div class="resume block-body">
                     <div class="resume secondary-title emphasize">
@@ -223,18 +284,10 @@
                     </div>
                     <ul>
                         <li>
-                            Worked with 3 other interns to independently develop a solution for IBM Watson Assistant
-                            to increase the user engagement rate of the product.
-                        </li>
-                        <li>
-                            Built a new feature with <b>Flask</b> and <b>ReactJS</b> that allows Assistant to generate
-                            interactive help pages
-                            based on the existing conversation flows, which can be embedded into the company's website.
-                        </li>
-                        <li>
-                            In the user tests conducted with internal and two external clients, the new feature has
-                            increased the user engagement rate by <b>2.5 times</b>. Also reduced the man power
-                            needed to maintain both the help articles and the chatbot content.
+                            Collaborated in a 4-intern team to build an embeddable interactive help-page generator for
+                            <strong>IBM Watson Assistant</strong> using <strong>Flask</strong> and
+                            <strong>ReactJS</strong>, increasing user engagement by <strong>2.5x</strong> in client
+                            evaluations while reducing content maintenance effort.
                         </li>
                     </ul>
                 </div>
@@ -252,25 +305,10 @@
                     </div>
                     <ul>
                         <li>
-                            Analyze the huge number of incidents that emerged from
-                            the <b>Azure</b> systems and their mitigation steps, develop
-                            internal tools to automate
-                            the procedures in the life cycle of each incident, detect or even predict
-                            the outage, thereby
-                            improving the stability of the Azure infrastructures.
-                        </li>
-                        <li>
-                            Responsible for the maintenance and development of an internal tool for
-                            estimating and predicting the radius of the impact of outages.
-                            Optimized the performance of <b>Kusto</b> queries to allow it to handle the alert storm
-                            caused by major accidents, and successfully migrate the tool to the Office
-                            365 team's incident management platform.
-                        </li>
-                        <li>
-                            Also collaborated on the development of the front-end visualization for our
-                            tools with <b>ReactJS</b>, and the design of the data monitoring and processing pipelines
-                            with
-                            <b>Azure Data Factory</b>.
+                            Built and maintained <strong>Azure</strong> incident-automation and outage impact-radius
+                            prediction tools with <strong>ReactJS</strong> and <strong>Azure Data Factory</strong>,
+                            optimizing <strong>Kusto</strong> queries for alert storms and migrating the tool to the
+                            Office 365 incident platform.
                         </li>
                     </ul>
                 </div>
@@ -305,36 +343,6 @@
                         <li>Use <strong>Object Storage Services and CDN network</strong>
                             to optimize the
                             website and attachments access performance
-                        </li>
-                    </ul>
-                </div>
-                <div class="resume block-body">
-                    <div class="resume secondary-title emphasize">
-                        <div>
-                            <div class="job-title dark-blue">Hack the North - Memoritis
-                            </div>
-                            <div class="org-title"><a href="https://devpost.com/software/memoritis"
-                                    target="_blank">devpost.com/software/memoritis</a>
-                            </div>
-                        </div>
-                        <div class="float-right">September 2019</div>
-                    </div>
-                    <ul>
-                        <li>A visualized web app to preserve and share valuable memories with others
-                            with similar experiences powered by NLP and machine learning, <b>responsible
-                                for the front-end UI design and implementation</b>.
-                        </li>
-                        <li>
-                            Backend implemented in Python with <b>Flask application server</b>;
-                            Google Video Intelligence
-                            APIs and word2vec were used to extract the features of uploaded videos and
-                            build the
-                            connectivity graph
-                        </li>
-                        <li>
-                            The frontend is implemented as a <strong>single-page app (SPA)</strong> built with
-                            <b>ReactJS</b> and bootstrap,
-                            graph visualization implemented with cytoscape.js.
                         </li>
                     </ul>
                 </div>

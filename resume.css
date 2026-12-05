@@ -34,6 +34,10 @@ p {
     margin: 0 0 0.3em 0;
 }
 
+#right li {
+    margin: 0 0 0.42em 0;
+}
+
 b,
 em {
     /*color: #333333;*/
@@ -192,6 +196,15 @@ em {
     padding-bottom: 5px;
 }
 
+#left-block-meta {
+    margin-top: 1.5em;
+}
+
+#left-block-meta .block-body {
+    display: block;
+    line-height: 1.35;
+}
+
 .star-rating {
     flex-shrink: 0;
 
@@ -232,8 +245,40 @@ em {
 
 /* Printing friendly optimizations */
 @media print {
+    @page {
+        margin: 8mm 10mm;
+    }
+
     div {
-        font-size: 14px;
+        font-size: 13px;
+    }
+
+    .block-title {
+        font-size: 18px;
+    }
+
+    .job-title {
+        font-size: 15.5px;
+    }
+
+    li,
+    p {
+        margin: 0 0 0.16em 0;
+        break-inside: avoid;
+    }
+
+    #right li {
+        margin: 0 0 0.3em 0;
+    }
+
+    #right .block-body ul {
+        margin-bottom: 0.25em;
+    }
+
+    .secondary-title {
+        margin: 0 0 4px 0;
+        break-inside: avoid;
+        break-after: avoid;
     }
 
     .skill-name,
@@ -250,16 +295,17 @@ em {
     .resume {
         padding: 0 1px 1px 1px;
         margin: 0 1px 1px 1px;
+        overflow: visible;
     }
 
     #resume {
-        margin: 1em;
+        margin: 0;
     }
 
     #left {
         margin: 0;
         padding: 0;
-        flex-basis: 250px;
+        flex-basis: 225px;
         flex-grow: 0;
         color: black;
         background: none;
@@ -280,11 +326,13 @@ em {
     }
 
     #left a[href^="http"] {
+        font-size: 0;
         color: transparent;
     }
 
     #left a[href^="http"]::before {
         content: attr(href);
+        font-size: 13px;
         color: black;
     }
 }
